@@ -14,7 +14,7 @@
   "dependencies": {
     "cms": "workspace:*",
     "express": "^4.19.2",
-    "next": "15.0.0-rc.0",
+    "next": "15.4.10",
     "web": "workspace:*"
   },
   "devDependencies": {
